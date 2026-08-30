@@ -1,0 +1,154 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "passwordHash": "$2a$10$Qp/o5gw4/WvUnmrPnVaG7.WAUx.xrBcMBqyUqGQMXU0In00Cfuhq2",
+      "name": "Admin",
+      "role": "admin",
+      "telegramChatId": null,
+      "mustChangePassword": true,
+      "createdAt": "2026-08-28T08:18:33.750Z"
+    },
+    {
+      "id": 2,
+      "username": "lisa",
+      "passwordHash": "$2a$10$HpKO2r/VqWH.3J28/9TbSeWS6KulE/end7EHHDGtHMJJwViAN9qbS",
+      "name": "Lisa",
+      "role": "sekretaris",
+      "telegramChatId": null,
+      "mustChangePassword": true,
+      "createdAt": "2026-08-28T08:18:33.954Z"
+    },
+    {
+      "id": 3,
+      "username": "amir",
+      "passwordHash": "$2a$10$tcuia2qnOFOlvIJ2kU9eMeJqB0faAlFILYEy.uz4sQk23CQR2QCri",
+      "name": "Amir",
+      "role": "kepala",
+      "telegramChatId": null,
+      "mustChangePassword": true,
+      "createdAt": "2026-08-28T08:18:34.137Z"
+    }
+  ],
+  "agenda": [
+    {
+      "id": 1,
+      "tanggal": "2026-08-28",
+      "jam": "08:00",
+      "asalSurat": "LAN",
+      "keterangan": "Diklat",
+      "tags": [
+        "Agendakan"
+      ],
+      "status": "baru",
+      "createdBy": 2,
+      "createdByName": "Lisa",
+      "createdAt": "2026-08-28T08:19:21.075Z",
+      "attachments": [
+        {
+          "id": 1,
+          "originalName": "SKKNI_Unit_Kompetensi_Tabel_Editable.docx",
+          "storedName": "e8de137638a19806a0a8178786a8153b.docx",
+          "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "size": 19084,
+          "uploadedBy": 2,
+          "uploadedByName": "Lisa",
+          "uploadedAt": "2026-08-28T08:19:30.532Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tanggal": "2026-02-10",
+      "jam": "11:01",
+      "asalSurat": "LAN",
+      "keterangan": "adsada",
+      "tags": [
+        "Agendakan"
+      ],
+      "status": "baru",
+      "createdBy": 2,
+      "createdByName": "Lisa",
+      "createdAt": "2026-08-28T09:02:47.480Z"
+    },
+    {
+      "id": 3,
+      "tanggal": "2026-02-10",
+      "jam": "08:00",
+      "asalSurat": "Lan",
+      "keterangan": "diklat",
+      "tags": [],
+      "status": "baru",
+      "createdBy": 2,
+      "createdByName": "Lisa",
+      "createdAt": "2026-08-28T09:02:56.920Z",
+      "attachments": [
+        {
+          "id": 2,
+          "originalName": "CV Erin Divayaning 2026 (2).pdf",
+          "storedName": "79fd2ea08347d1d7c704e89cc1bcb19d.pdf",
+          "mimeType": "application/pdf",
+          "size": 154524,
+          "uploadedBy": 2,
+          "uploadedByName": "Lisa",
+          "uploadedAt": "2026-08-28T09:03:04.607Z"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tanggal": "2026-08-28",
+      "jam": "08:00",
+      "asalSurat": "LAN123",
+      "keterangan": "SADASDA",
+      "tags": [],
+      "status": "baru",
+      "createdBy": 2,
+      "createdByName": "Lisa",
+      "createdAt": "2026-08-28T09:03:49.720Z",
+      "attachments": [
+        {
+          "id": 3,
+          "originalName": "CV Erin Divayaning 2026 (2).pdf",
+          "storedName": "491ae248f25efe8b2c50f33e901ea657.pdf",
+          "mimeType": "application/pdf",
+          "size": 154524,
+          "uploadedBy": 2,
+          "uploadedByName": "Lisa",
+          "uploadedAt": "2026-08-28T09:03:53.250Z"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tanggal": "2026-08-27",
+      "jam": "08:00",
+      "asalSurat": "Pusdiklat",
+      "keterangan": "Zoom",
+      "tags": [
+        "Agendakan"
+      ],
+      "status": "baru",
+      "createdBy": 2,
+      "createdByName": "Lisa",
+      "createdAt": "2026-08-28T09:29:37.048Z",
+      "attachments": [
+        {
+          "id": 4,
+          "originalName": "Paper_1-Vision_Transformers_and_Convolutional_Neural_Networks.pdf",
+          "storedName": "779049baa9b63e2a08101079f6ff24d8.pdf",
+          "mimeType": "application/pdf",
+          "size": 940105,
+          "uploadedBy": 2,
+          "uploadedByName": "Lisa",
+          "uploadedAt": "2026-08-28T09:29:44.569Z"
+        }
+      ]
+    }
+  ],
+  "pendingTelegram": [],
+  "nextAgendaId": 6,
+  "nextUserId": 4,
+  "nextAttachmentId": 5
+}

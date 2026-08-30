@@ -1,0 +1,28 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+  command = "npm install"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Semua panggilan frontend ke /api/... diarahkan ke Netlify Function `api`.
+# Frontend (public/js/app.js) TIDAK perlu diubah sama sekali karena tetap
+# memanggil path relatif /api/... seperti biasa.
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# Webhook Telegram: Telegram akan POST ke /telegram-webhook
+[[redirects]]
+  from = "/telegram-webhook"
+  to = "/.netlify/functions/telegram-webhook"
+  status = 200
+
+# SPA fallback: route selain /api dan file statis tetap dilayani index.html,
+# supaya deep link seperti /?agendaId=12 tetap berfungsi.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

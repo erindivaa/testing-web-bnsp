@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Agenda Sekretariat</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<!-- ===== LOGIN VIEW ===== -->
+<div id="loginView" class="login-wrap hidden">
+  <form id="loginForm" class="login-card">
+    <h1 class="login-title">Agenda Sekretariat</h1>
+    <p class="login-sub">Masuk untuk mengelola atau melihat agenda</p>
+    <label>Username</label>
+    <input type="text" id="loginUsername" autocomplete="username" required />
+    <label>Password</label>
+    <input type="password" id="loginPassword" autocomplete="current-password" required />
+    <button type="submit">Masuk</button>
+    <p id="loginError" class="error-text hidden"></p>
+  </form>
+</div>
+
+<!-- ===== APP VIEW ===== -->
+<div id="appView" class="hidden">
+  <header class="topbar">
+    <h1>AGENDA KEPALA SEKRETARIAT 2026</h1>
+    <div class="user-box">
+      <span id="userName"></span>
+      <span id="userRole" class="role-badge"></span>
+      <button id="logoutBtn" class="ghost-btn">Keluar</button>
+    </div>
+  </header>
+
+  <nav id="tabBar" class="tab-bar"></nav>
+
+  <main class="content">
+
+    <!-- Agenda panel -->
+    <section id="panelAgenda">
+      <div class="view-toggle">
+        <button id="viewListBtn" class="view-toggle-btn active">📋 Semua Jadwal</button>
+        <button id="viewDailyBtn" class="view-toggle-btn">📅 Per Tanggal</button>
+      </div>
+
+      <button id="addAgendaBtn" class="primary-btn add-btn hidden">+ Tambah Agenda</button>
+
+      <!-- Tampilan "Semua Jadwal": semua agenda lalu & akan datang, dikelompokkan per tanggal -->
+      <div id="listViewWrap">
+        <button id="jumpTodayBtn" class="ghost-btn jump-today-btn hidden">🔵 Lompat ke Hari Ini</button>
+        <div id="agendaListContainer"></div>
+        <p id="listEmptyState" class="empty-state hidden">Belum ada agenda sama sekali.</p>
+      </div>
+
+      <!-- Tampilan "Per Tanggal": satu hari, seperti sebelumnya -->
+      <div id="dailyViewWrap" class="hidden">
+        <div class="date-nav">
+          <button id="prevDay" class="ghost-btn">‹</button>
+          <div id="dateLabel" class="date-label"></div>
+          <button id="nextDay" class="ghost-btn">›</button>
+          <button id="todayBtn" class="ghost-btn">Hari Ini</button>
+        </div>
+        <div id="agendaGrid" class="agenda-grid"></div>
+        <p id="emptyState" class="empty-state hidden">Belum ada agenda di tanggal ini.</p>
+      </div>
+    </section>
+
+    <!-- Admin: Users panel -->
+    <section id="panelUsers" class="hidden">
+      <h2>Kelola User</h2>
+      <div class="card-block">
+        <h3>Tambah User Baru</h3>
+        <form id="addUserForm" class="inline-form">
+          <input type="text" id="newName" placeholder="Nama" required />
+          <input type="text" id="newUsername" placeholder="Username" required />
+          <input type="text" id="newPassword" placeholder="Password awal" required />
+          <select id="newRole">
+            <option value="sekretaris">Sekretaris</option>
+            <option value="kepala">Kepala Sekretariat</option>
+            <option value="admin">Admin</option>
+          </select>
+          <button type="submit" class="primary-btn">Tambah</button>
+        </form>
+      </div>
+
+      <div class="card-block">
+        <h3>Daftar User</h3>
+        <table class="users-table" id="usersTable"></table>
+      </div>
+
+      <div class="card-block">
+        <h3>Chat Telegram Menunggu Dihubungkan</h3>
+        <p class="hint">Minta orang yang bersangkutan mengirim <code>/start</code> ke bot Telegram, lalu hubungkan chat ID-nya ke akun di bawah.</p>
+        <table class="users-table" id="pendingTable"></table>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
